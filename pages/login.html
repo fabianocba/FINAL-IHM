@@ -21,7 +21,12 @@
         <input type="E-mail" id="E-mail" placeholder="Digite seu E-mail" required>
         <label for="Senha"><strong>Senha</strong> </label>
         <input type="password" id="Senha" placeholder="********" required>
-        <button type="submit" class="entrar">Entrar </button>
+        <button type="button" onclick="entrar()" class="entrar">Entrar </button>
+        <script>
+          function entrar(){
+            window.location.href="inicio.html"
+          }
+        </script>
         <br><br>
         <div class="divisor">
           <span> Ou continue com</span>
@@ -29,7 +34,7 @@
         <button type="button" class="whatsApp"><strong>Entrar com whatsApp</strong></button>
         <br>
         <p><span class="nao">Não tem uma conta?</span>
-        <span class="sim">Cadastre-se</span></p>
+        <span class="sim"><a href="cadastre-se.html">Cadastre-se</a></span></p>
       </form>
     </section>
   </main>

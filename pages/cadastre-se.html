@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+</html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>clinica mais saúde</title>
+    <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+  <header class="cabecalho1">
+    <img src="../assets/images/logo.png" alt="">
+  </header> 
+  
+  
+  <main>
+    <section class="formulario1">
+      <h2>Criar conta</h2>
+      <p>Preencha suas informações pra continuar o cadastro.</p>
+      <form action="">
+        <label for="Nome">  <strong>Nome</strong></label>
+        <input type="text" id="Nome" placeholder="Digite seu nome" required>
+        <label 
+         for="E-mail">  <strong>E-mail</strong></label>
+        <input type="E-mail" id="E-mail" placeholder="Digite seu E-mail" required>
+        <label for="Senha"><strong>Senha</strong> </label>
+        <input type="password" id="Senha" placeholder="Digite sua senha" required>
+        <label for="confirme senha"><strong>Confirme senha</strong> </label>
+        <input type="password" id="Confirme senha" placeholder="Confirme senha" required>
+        <label 
+         for="Telefone">  <strong>Telefone</strong></label>
+        <input type="number" id="Telefone" placeholder="Telefone/ whatsapp" required>
+        
+        <div class="divisor">
+          <span> Ou continue com</span>
+        </div>
+        <button type="button" onclick="criarconta()"class="Criar">Criar conta</button>
+        <script>
+            function criarconta(){
+                window.location.href ="inicio.html";
+            }
+        </script>
+
+        
+        <br><br>
+    
+        <p><span class="nao">Já tem uma conta?</span>
+        <span class="sim"><a href="cadastre-se.html">Entrar</a></span></p>
+      </form>
+    </section>
+  </main>
+</body>
+</html>
