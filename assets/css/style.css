@@ -1,0 +1,263 @@
+<<<<<<< HEAD
+=======
+/* Os estilos do projeto serão desenvolvidos posteriormente. */
+.cabecalho {
+    background: linear-gradient(to right, #154072, #35c7a5);
+    padding: 20px;
+    text-align: center;
+}
+
+.cabecalho img {
+    width: 200px;
+    height: 100px;
+    object-fit: cover;
+    object-position: center;
+}
+
+.formulario p {
+    text-align: center;
+    color: gray;
+}
+
+.formulario h2 {
+    text-align: center;
+    background: linear-gradient(to right, #154072, #35c7a5);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-size: larger;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin-bottom: 5px;
+}
+
+.formulario label {
+    display: block;
+    margin-top: 5px;
+    color: gray;
+    width: 100%;
+}
+
+.formulario input {
+    width: 90%;
+    height: 50px;
+    display: block;
+    margin: 0 auto;
+    padding: 12px;
+    box-sizing: border-box;
+    margin-top: 5px;
+    border-radius: 8px;
+    border: 1px solid;
+
+}
+
+.entrar {
+    width: 80%;
+    padding: 8px;
+    box-sizing: border-box;
+    margin-top: 10px;
+    background: linear-gradient(to right, #154072, #35c7a5);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    display: block;
+    margin: 0 auto;
+    margin-bottom: 15px;
+    margin-top: 20px;
+}
+
+.whatsApp {
+    background-color: white;
+    width: 60%;
+    padding: 8px;
+    box-sizing: border-box;
+    margin-top: 10px;
+    border-radius: 8px;
+    border: 1px solid;
+    cursor: pointer;
+    display: block;
+    margin: 10px auto;
+
+}
+
+.divisor {
+    margin-top: 10px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+}
+
+.divisor::before,
+.divisor::after {
+    content: "";
+    display: block;
+    flex: 1;
+    height: 1px;
+    background: #ccc;
+}
+
+.divisor span {
+    font-size: 14px;
+    color: #777;
+    white-space: nowrap;
+}
+
+.nao {
+    text-align: center;
+    color: black;
+}
+
+.sim {
+    text-align: center;
+    color: #154072;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    width: 100%;
+    max-width: 1480px;
+    min-height: 2680px;
+    margin: 0 auto;
+}
+
+header.cabecalho {
+  background-color: #161853;
+  padding: 16px 48px;
+}
+
+header.cabecalho > div {
+  display: flex;
+  justify-content: space-between; 
+  align-items: center; 
+  max-width: 1200px; 
+  margin: 0 auto;
+}
+
+.cabecalho__logo {
+  height: 56px; 
+  width: 120px;
+}
+
+nav{
+  display: flex;
+  align-items: center;
+  gap: 32px; 
+}
+
+nav ul {
+  display: flex;
+  align-items: center;
+  list-style: none; 
+  gap: 20px; 
+  margin: 0;
+  padding: 0;
+}
+
+
+.menu__link {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 1rem;
+  font-weight: 500;
+  transition: opacity 0.2s;
+}
+
+.menu__link:hover {
+  opacity: 0.8;
+}
+
+.menu__botao {
+  background-color: #2563eb;
+  color: #ffffff;
+  text-decoration: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  transition: background-color 0.2s;
+}
+
+.menu__botao:hover {
+  background-color: #1d4ed8;
+}
+
+* Rodapé */
+
+.rodape {
+    background: var(--azul-escuro);
+    color: var(--branco);
+    padding-top: 35px;
+}
+
+.rodape__conteudo {
+    display: grid;
+    grid-template-columns: 1fr 1fr fr;
+    gap: 10px 30px;
+    padding: 0 40px;
+}
+
+.rodape__marca,
+.rodape__titulo {
+    font-weight: 600;
+    margin-bottom: 10px;
+    padding: 0 35px;
+}
+
+.rodape__lista {
+    list-style: none; 
+    padding-left: 0; 
+}
+
+.rodape__texto,
+.rodape__lista li {
+    font-size: 0.82rem;
+    margin-bottom: 10px;
+    color: #d2d8ed;
+}
+
+.rodape__form {
+    display: flex;
+    gap: 7px;
+    padding: 0 35px;
+}
+
+.rodape__input {
+    flex: 1;
+    min-width: 0;
+    padding: 10px;
+    border: none;
+    border-radius: 7px;
+}
+
+.rodape__mensagem {
+    margin-top: 8px;
+    font-size: 0.8rem;
+}
+
+.btn--primario{
+    width: 15%;
+    min-height: 54px;
+    border: none;
+    border-radius: 8px;
+    background: linear-gradient(90deg, var(--azul-escuro), var(--verde));
+    color: var(--branco);
+    font: 600 1rem 'Poppins', sans-serif;
+    cursor: pointer;
+}
+
+.rodape__logo {
+    display: inline-block;
+    margin: 0;
+    justify-content: center;
+    height: 70px;
+    margin-top: 30px;
+    padding: 15px;
+    font-size: 0.8rem;
+}
+>>>>>>> ee44cd466aef4308ff323e151626be4e2820a43b
