@@ -1,263 +1,137 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="pt-br">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Pagamento | Clínica Saúde+</title>
-    <link rel="stylesheet" href="figma/agendamentos.css">
-    <link rel="stylesheet" href="figma/home.css">
-    <style>
-        .dados-consulta-grid {
-            display: grid;
-            grid-template-columns: repeat(2, 1fr);
-            gap: 16px;
-            background-color: #F5FBF9;
-            padding: 22px;
-            border-radius: 14px;
-            border: 1px solid #E5F2EF;
-            margin-bottom: 30px;
-        }
+    <title>Pagamento | Clínica Saúde +</title>
+    <link rel="stylesheet" href="../assets/css/pagamento.css">
 
-        .dado-item span {
-            display: block;
-            color: #9AAAB0;
-            font-size: 12px;
-            margin-bottom: 5px;
-        }
-
-        .dado-item strong {
-            color: #183B50;
-            font-size: 15px;
-        }
-
-        .secao-pagamento-titulo {
-            color: #183B50;
-            font-size: 18px;
-            margin-bottom: 15px;
-        }
-
-        .opcao-radio {
-            display: flex;
-            align-items: flex-start;
-            gap: 12px;
-            padding: 16px;
-            border: 1px solid #DDEAE6;
-            border-radius: 12px;
-            background-color: #FBFEFD;
-            margin-bottom: 12px;
-            cursor: pointer;
-            transition: 0.3s;
-        }
-
-        .opcao-radio:hover {
-            border-color: #39AAA0;
-            background-color: #F5FBF9;
-        }
-
-        .opcao-radio input[type="radio"] {
-            margin-top: 3px;
-            accent-color: #39AAA0;
-            width: 16px;
-            height: 16px;
-        }
-
-        .opcao-radio strong {
-            display: block;
-            color: #183B50;
-            font-size: 15px;
-            margin-bottom: 3px;
-        }
-
-        .opcao-radio small {
-            color: #82939B;
-            font-size: 13px;
-            line-height: 1.4;
-        }
-
-        .resumo-valor {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            padding: 20px 0;
-            margin-top: 20px;
-            border-top: 1px solid #EDF3F1;
-            font-size: 18px;
-            font-weight: bold;
-            color: #183B50;
-        }
-
-        .resumo-valor span {
-            color: #39AAA0;
-            font-size: 24px;
-        }
-
-        @media (max-width: 600px) {
-            .dados-consulta-grid {
-                grid-template-columns: 1fr;
-            }
-        }
-    </style>
 </head>
 <body>
+    <!-- cabecalho -->
+  <header class="cabecalho">
+    <div>
+      <a href="../index.html" class="cabecalho__logo">
+        <img src="../assets/images/logo.png" alt="Logo Clínica Saúde +" width="120" height="58"></a>
 
-    <header class="cabecalho">
-        <div class="container navegacao">
-            <a href="figma/index.html" class="logo">
-                <span class="logo-icone" aria-hidden="true">✚</span>
-                <span>Clínica <strong>Saúde+</strong></span>
-            </a>
+      <nav class="nav">
+        <ul>
+          <li><a href="../index.html" class="menu__link">Home</a></li>
+          <li><a href="../index.html#servicos" class="menu__link">Serviços</a></li>
+          <li><a href="#contato" class="menu__link">Contato</a></li>
+        </ul>
+        <a href="login.html" class="menu__botao" id="btnConta" data-pasta="">Conta Paciente</a>
+      </nav>
+    </div>
+  </header>
+  
+    <!-- main -->
+    <main class="pagamento">
+        <section class="banner-pay">
+            <h1>Pagamento</h1>
+            <p>Confira os dados da consulta e escolha a forma de pagamento</p>
+        </section>
 
-            <nav class="menu" aria-label="Menu principal">
-                <a href="figma/index.html">Home</a>
-                <a href="figma/index.html#servicos">Serviços</a>
-                <a href="figma/index.html#contato">Contato</a>
-                <a href="figma/meusagendamentos.html">Conta Paciente</a>
-            </nav>
+    <!--dados da consulta-->
+    
+    <main class="container-pay">
+        <h2>Dados da consulta</h2>
 
-            <a href="figma/meusagendamentos.html" class="botao-agendar">
-                Meus agendamentos
-            </a>
-        </div>
-    </header>
+            <p>
+                <strong>Especialidade:</strong>
+                <span id="especialidade-pay"></span>
+            </p>
 
-    <main class="pagina-agendamentos">
-        <div class="container">
-            <div class="titulo-agendamentos">
-                <span class="subtitulo">FINALIZAÇÃO DE CONSULTA</span>
-                <h1>Pagamento</h1>
-                <p>Confira os dados da consulta e escolha a forma de pagamento.</p>
-            </div>
+            <p>
+                <strong>Profissional:</strong>
+                <span id="profissional-pay"></span>
+            </p>
 
-            <div class="formulario-card">
-                <h2 class="secao-pagamento-titulo">Dados da consulta</h2>
+            <p>
+                <strong>Data:</strong>
+                <span id="data-consulta-pay"></span>
+            </p>
 
-                <div class="dados-consulta-grid">
-                    <div class="dado-item">
-                        <span>Especialidade:</span>
-                        <strong id="pagEspecialidade">Cardiologia</strong>
-                    </div>
+            <p>
+                <strong>Horário:</strong>
+                <span id="horario-pay"></span>
+            </p>
 
-                    <div class="dado-item">
-                        <span>Profissional:</span>
-                        <strong id="pagProfissional">Dra. Mariana Costa</strong>
-                    </div>
+        </section>
 
-                    <div class="dado-item">
-                        <span>Data:</span>
-                        <strong id="pagData">02/12/2026</strong>
-                    </div>
+        <!--formas de pagamento-->
 
-                    <div class="dado-item">
-                        <span>Horário:</span>
-                        <strong id="pagHorario">14:00</strong>
-                    </div>
-                </div>
+        <section class="formas-pagamento">
 
-                <form id="formPagamento">
-                    <h2 class="secao-pagamento-titulo">Formas de pagamento</h2>
-                    <p style="color: #82939B; font-size: 13px; margin-bottom: 14px;">Selecione uma opção:</p>
+            <h2>Formas de pagamento</h2>
 
-                    <label class="opcao-radio">
-                        <input type="radio" name="forma_pagamento" value="pix" required checked>
-                        <div>
-                            <strong>Pix</strong>
-                            <small>Aprovação imediata via QR Code ou chave copia e cola.</small>
-                        </div>
-                    </label>
+            <p>Selecione uma opção:</p>
 
-                    <label class="opcao-radio">
-                        <input type="radio" name="forma_pagamento" value="credito" required>
-                        <div>
-                            <strong>Cartão de crédito</strong>
-                            <small>Pagamento online seguro em até 3x sem juros.</small>
-                        </div>
-                    </label>
+            <label>
+                <input type="radio" name="pagamento" value="pix">
+                Pix
+            </label>
 
-                    <label class="opcao-radio">
-                        <input type="radio" name="forma_pagamento" value="dinheiro" required>
-                        <div>
-                            <strong>Pagamento Presencial</strong>
-                            <small>Pague diretamente na clínica em até 5 dias após a confirmação do agendamento.</small>
-                        </div>
-                    </label>
+            <label>
+                <input type="radio" name="pagamento" value="credito">
+                Cartão de crédito
+            </label>
 
-                    <div class="resumo-valor">
-                        <div>Valor da consulta:</div>
-                        <span>R$ 180,00</span>
-                    </div>
+            <label>
+                <input type="radio" name="pagamento" value="dinheiro">
+                Pagamento Presencial
+            </label>
 
-                    <button type="submit" class="botao-enviar">
-                        Confirmar agendamento →
-                    </button>
-                </form>
-            </div>
-        </div>
+            <!--Detalhes da forma de pagamento-->
+            <div id="detalhes-pagamento"></div>
+
+        </section>
+
+        <!--valor da consulta e confirmação-->
+        <section class="valor-consulta">
+
+            <h2>Valor da consulta:</h2>
+
+            <p id="valor-total"></p>
+
+            <button type="button" id="btn-confirmar">
+                Confirmar agendamento
+            </button>
+
+        </section>
+
     </main>
 
     <footer class="rodape" id="contato">
-        <div class="container rodape-conteudo">
-            <div class="rodape-coluna rodape-marca">
-                <a href="figma/index.html" class="logo">
-                    <span class="logo-icone" aria-hidden="true">✚</span>
-                    <span>Clínica <strong>Saúde+</strong></span>
-                </a>
-                <p>
-                    Cuidar de você é nossa prioridade.
-                    Saúde, acolhimento e qualidade em
-                    cada atendimento.
-                </p>
-            </div>
 
-            <div class="rodape-coluna">
-                <h3>Navegação</h3>
-                <a href="figma/index.html">Início</a>
-                <a href="figma/index.html#servicos">Nossos serviços</a>
-                <a href="figma/index.html#sobre">Sobre a clínica</a>
-                <a href="figma/meusagendamentos.html">Meus agendamentos</a>
-            </div>
+      <div class="rodape__conteudo">
+        <h4>Contato</h4>
+        <ul class="rodape__lista">
+          <li>Rua Esperança, Nº 127 – Bela Vista</li>
+          <li>Guanambi – BA</li>
+          <li>(77) 99999-9999</li>
+          <li>contato@clinicasaudemais.com.br</li>
+        </ul>
+      </div>
 
-            <div class="rodape-coluna">
-                <h3>Atendimento</h3>
-                <p>Segunda a sexta</p>
-                <p>08h às 18h</p>
-                <p>Atendimento presencial e online</p>
-            </div>
-
-            <div class="rodape-coluna">
-                <h3>Entre em contato</h3>
-                <p>Estamos aqui para cuidar de você.</p>
-                <a href="#">Voltar ao início ↑</a>
-            </div>
-        </div>
-
-        <div class="rodape-base">
-            <div class="container">
-                <p>© 2026 Clínica Saúde+. Todos os direitos reservados.</p>
-                <p>Desenvolvido com cuidado e dedicação.</p>
-            </div>
-        </div>
+      <div>
+        <h4 class="rodape__titulo">Receba novidades</h4>
+        <form class="rodape__form" id="formNewsletter" novalidate>
+          <input type="email" class="rodape__input" id="emailNewsletter" placeholder="Seu e-mail">
+          <button type="submit" class="btn btn--primario">Enviar</button>
+        </form>
+      </div>
+    </div>
+    
+    <div class="rodape__logo">
+       <p>© Clínica Saúde + | Todos os direitos reservados.</p>
+       <img src="../assets/images/logo.png" alt="Logo Clínica Saúde +" class="rodape__logo" width="120" height="56">
+    </div>
+   
     </footer>
+  </footer>
+    
+    <script src="../assets/scripts/pagamento.js"></script>
 
-    <script>
-        const consultaPendente = JSON.parse(localStorage.getItem("novaConsulta"));
-        if (consultaPendente) {
-            document.getElementById("pagEspecialidade").textContent = consultaPendente.especialidade;
-            document.getElementById("pagProfissional").textContent = consultaPendente.profissional;
-            document.getElementById("pagData").textContent = consultaPendente.data;
-            document.getElementById("pagHorario").textContent = consultaPendente.horario;
-        }
-
-        document.getElementById("formPagamento").addEventListener("submit", function(e) {
-            e.preventDefault();
-            if (consultaPendente) {
-                const salvas = JSON.parse(localStorage.getItem("consultasSalvas")) || [];
-                salvas.push(consultaPendente);
-                localStorage.setItem("consultasSalvas", JSON.stringify(salvas));
-                localStorage.removeItem("novaConsulta");
-            }
-            alert("Agendamento e pagamento confirmados com sucesso!");
-            window.location.href = "figma/meusagendamentos.html";
-        });
-    </script>
 </body>
 </html>
