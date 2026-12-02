@@ -4,7 +4,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>clinica mais saúde</title>
-    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/login.css">
+    <a href="figma/index.html"></a>
+    
 </head>
 <body>
   <header class="cabecalho">
@@ -21,17 +23,25 @@
         <input type="E-mail" id="E-mail" placeholder="Digite seu E-mail" required>
         <label for="Senha"><strong>Senha</strong> </label>
         <input type="password" id="Senha" placeholder="********" required>
-        <button type="submit" class="entrar">Entrar </button>
+        <button type="button" onclick="window.location.href='figma/index.html' " class="entrar">Entrar</button>
         <br><br>
         <div class="divisor">
           <span> Ou continue com</span>
         </div>
-        <button type="button" class="whatsApp"><strong>Entrar com whatsApp</strong></button>
+
+
+       <button type="button" class="whatsApp"
+onclick="window.open(&quot;https://wa.me/557798098985?text=Olá%2C gostaria de conversar com um atendente da Clínica Mais Saúde.&quot;, &quot;_blank&quot;)">
+    <strong>Entrar com WhatsApp</strong>
+</button>
+      
         <br> <br>
         <p><span class="nao">Não tem uma conta?</span>
         <span class="sim">Cadastre-se</span></p>
       </form>
     </section>
   </main>
+  
+  
 </body>
 </html>
