@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Conta Paciente | Clínica Saúde +</title>
+  <link rel="icon" href="../assets/images/logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/conta-paciente.css">
+</head>
+<body>
+
+  <!-- cabecalho -->
+
+  <header class="cabecalho">
+    <div>
+      <a href="../index.html" class="cabecalho__logo">
+        <img src="../assets/images/logo.png" alt="Logo Clínica Saúde +" width="120" height="5000"></a>
+
+      <nav class="nav">
+        <ul>
+          <li><a href="../index.html" class="menu__link">Home</a></li>
+          <li><a href="../index.html#servicos" class="menu__link">Serviços</a></li>
+          <li><a href="#contato" class="menu__link">Contato</a></li>
+        </ul>
+        <a href="login.html" class="menu__botao" id="btnConta" data-pasta="">Conta Paciente</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="conta">
+    <!-- banner-->
+    <section class="banner">
+      <div class="banner__icone">
+        <img src="../assets/images/icons/usuario.svg" alt="">
+      </div>
+      <h1 class="banner__titulo">Conta Paciente</h1>
+
+    <div class="container conta__conteudo">
+
+      <!-- perfil -->
+      <section class="conta__perfil cartao-conta">
+        <div class="conta__avatar" id="contaAvatar" aria-hidden="true"></div>
+        <div class="conta__perfil-info">
+          <h2 class="conta__nome" id="contaNome">Nome Completo</h2>
+          <p class="conta__email" id="contaEmailResumo">email@exemplo.com</p>
+          <span class="conta__selo">Paciente</span>
+        </div>
+      </section>
+
+      <!-- dados -->
+      <section class="cartao-conta">
+        <h3 class="conta__subtitulo">Dados pessoais</h3>
+
+        <form class="conta__form" id="formDados" novalidate>
+          <div class="campo">
+            <label for="contaNomeInput" class="campo__rotulo">Nome</label>
+            <div class="campo__caixa">
+              <img src="../assets/images/usuario.svg" alt="" class="campo__icone">
+              <input type="text" id="contaNomeInput" class="campo__input" value="Nome Completo" autocomplete="name" disabled>
+            </div>
+            <span class="campo__erro"></span>
+          </div>
+
+          <div class="campo">
+            <label for="contaEmail" class="campo__rotulo">E-mail</label>
+            <div class="campo__caixa">
+              <img src="../assets/images/email.svg" alt="" class="campo__icone">
+              <input type="email" id="contaEmail" class="campo__input" value="email@exemplo.com" autocomplete="email" disabled>
+            </div>
+            <span class="campo__erro"></span>
+          </div>
+
+          <div class="campo">
+            <label for="contaTelefone" class="campo__rotulo">Telefone</label>
+            <div class="campo__caixa">
+              <img src="../assets/images/telefone.svg" alt="" class="campo__icone">
+              <input type="tel" id="contaTelefone" class="campo__input" value="(77) 99999-9999" autocomplete="tel" disabled>
+            </div>
+            <span class="campo__erro"></span>
+          </div>
+
+          <div class="conta__acoes">
+            <button type="button" class="btn btn--contorno" id="btnEditar">Editar dados</button>
+            <button type="submit" class="btn btn--primario" id="btnSalvar" hidden>Salvar alterações</button>
+          </div>
+        </form>
+      </section>
+    
+    <div class="rodape__logo">
+       <p>© Clínica Saúde + | Todos os direitos reservados.</p>
+       <img src="../assets/images/logo.png" alt="Logo Clínica Saúde +" class="rodape__logo" width="120" height="56">
+    </div>
+
+</body>
+</html>
