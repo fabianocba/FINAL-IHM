@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>clinica mais saúde</title>
     <link rel="stylesheet" href="../assets/css/login.css">
-    
+    <link rel="stylesheet" href="../assets/css/agendamento.css">
 </head>
 <body>
   <header class="cabecalho1">
@@ -19,18 +19,35 @@
       <h2>Criar conta</h2>
       <p>Preencha suas informações pra continuar o cadastro.</p>
       <form action="">
-        <label for="Nome">  <strong>Nome</strong></label>
-        <input type="text" id="Nome" placeholder="Digite seu nome" required>
-        <label 
-         for="E-mail">  <strong>E-mail</strong></label>
-        <input type="E-mail" id="E-mail" placeholder="Digite seu E-mail" required>
-        <label for="Senha"><strong>Senha</strong> </label>
-        <input type="password" id="Senha" placeholder="Digite sua senha" required>
-        <label for="confirme senha"><strong>Confirme senha</strong> </label>
-        <input type="password" id="Confirme senha" placeholder="Confirme senha" required>
-        <label 
-         for="Telefone">  <strong>Telefone</strong></label>
-        <input type="number" id="Telefone" placeholder="Telefone/ whatsapp" required>
+        <label for="Nome"><strong>Nome</strong></label>
+<div class="campo-icon">
+    <img src="../assets/images/usuario.svg" alt="">
+    <input type="text" id="Nome" placeholder="Digite seu nome" required>
+</div>
+
+<label for="E-mail"><strong>E-mail</strong></label>
+<div class="campo-icon">
+    <img src="../assets/images/email.svg" alt="">
+    <input type="email" id="E-mail" placeholder="Digite seu E-mail" required>
+</div>
+
+<label for="Senha"><strong>Senha</strong></label>
+<div class="campo-icon">
+    <img src="../assets/images/chave.svg" alt="">
+    <input type="password" id="Senha" placeholder="Digite sua senha" required>
+</div>
+
+<label for="Confirme-senha"><strong>Confirme senha</strong></label>
+<div class="campo-icon">
+    <img src="../assets/images/chave.svg" alt="">
+    <input type="password" id="Confirme-senha" placeholder="Confirme senha" required>
+</div>
+
+<label for="Telefone"><strong>Telefone</strong></label>
+<div class="campo-icon">
+    <img src="../assets/images/telefone.svg" alt="">
+    <input type="tel" id="Telefone" placeholder="Telefone/ whatsapp" required>
+</div>
         
         <div class="divisor">
           <span> Ou continue com</span>
@@ -44,5 +61,34 @@
       </form>
     </section>
   </main>
+
+  <footer class="rodape" id="contato">
+
+      <div class="rodape__conteudo">
+        <h4>Contato</h4>
+        <ul class="rodape__lista">
+          <li>Rua Esperança, Nº 127 – Bela Vista</li>
+          <li>Guanambi – BA</li>
+          <li>(77) 99999-9999</li>
+          <li>contato@clinicasaudemais.com.br</li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="rodape__titulo">Receba novidades</h4>
+        <form class="rodape__form" id="formNewsletter" novalidate>
+          <input type="email" class="rodape__input" id="emailNewsletter" placeholder="Seu e-mail">
+          <button type="submit" class="btn--primario">Enviar</button>
+        </form>
+      </div>
+    </div>
+    
+    <div class="rodape__logo">
+       <p>© Clínica Saúde + | Todos os direitos reservados.</p>
+       <img src="../assets/images/logo.png" alt="Logo Clínica Saúde +" class="rodape__logo" width="120" height="56">
+    </div>
+   
+  </footer>
+
 </body>
 </html>

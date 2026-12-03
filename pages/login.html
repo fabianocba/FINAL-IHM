@@ -5,43 +5,87 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>clinica mais saúde</title>
     <link rel="stylesheet" href="../assets/css/login.css">
-    <a href="figma/index.html"></a>
-    
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/agendamento.css">
 </head>
 <body>
   <header class="cabecalho">
     <img src="../assets/images/logo.png" alt="">
   </header> 
   
-  
   <main>
     <section class="formulario">
       <h2>Bem vindo!</h2>
       <p>Faça login para continuar.</p>
+
       <form action="">
-        <label for="E-mail">  <strong>E-mail</strong></label>
-        <input type="E-mail" id="E-mail" placeholder="Digite seu E-mail" required>
-        <label for="Senha"><strong>Senha</strong> </label>
-        <input type="password" id="Senha" placeholder="********" required>
-        <button type="button" onclick="window.location.href='figma/index.html' " class="entrar">Entrar</button>
-        <br><br>
-        <div class="divisor">
-          <span> Ou continue com</span>
+        <label for="E-mail"><strong>E-mail</strong></label>
+        <div class="campo-icon">
+            <img src="../assets/images/email.svg" alt="">
+            <input type="email" id="E-mail" placeholder="Digite seu E-mail" required>
         </div>
 
+        <label for="Senha"><strong>Senha</strong></label>
+        <div class="campo-icon">
+            <img src="../assets/images/chave.svg" alt="">
+            <input type="password" id="Senha" placeholder="********" required>
+        </div>
 
-       <button type="button" class="whatsApp"
-onclick="window.open(&quot;https://wa.me/557798098985?text=Olá%2C gostaria de conversar com um atendente da Clínica Mais Saúde.&quot;, &quot;_blank&quot;)">
-    <strong>Entrar com WhatsApp</strong>
-</button>
+        <label for="Telefone"><strong>Telefone</strong></label>
+        <div class="campo-icon">
+            <img src="../assets/images/telefone.svg" alt="">
+            <input type="tel" id="Telefone" placeholder="Telefone/WhatsApp" required>
+        </div>
+
+        <button type="button" onclick="window.location.href='figma/index.html'" class="entrar">Entrar</button>
+
+        <br><br>
+
+        <div class="divisor">
+            <span>Ou continue com</span>
+        </div>
+
+        <button type="button" class="whatsApp"
+        onclick="window.open(&quot;https://wa.me/557798098985?text=Olá%2C gostaria de conversar com um atendente da Clínica Mais Saúde.&quot;, &quot;_blank&quot;)">
+            <strong>Entrar com WhatsApp</strong>
+        </button>
       
-        <br> <br>
-        <p><span class="nao">Não tem uma conta?</span>
-        <span class="sim">Cadastre-se</span></p>
+        <br><br>
+
+        <p>
+            <span class="nao">Não tem uma conta?</span>
+            <a href="figma/index.html" class="sim">Cadastre-se</a>
+        </p>
       </form>
     </section>
   </main>
-  
-  
+
+  <footer class="rodape" id="contato">
+
+      <div class="rodape__conteudo">
+        <h4>Contato</h4>
+        <ul class="rodape__lista">
+          <li>Rua Esperança, Nº 127 – Bela Vista</li>
+          <li>Guanambi – BA</li>
+          <li>(77) 99999-9999</li>
+          <li>contato@clinicasaudemais.com.br</li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="rodape__titulo">Receba novidades</h4>
+        <form class="rodape__form" id="formNewsletter" novalidate>
+          <input type="email" class="rodape__input" id="emailNewsletter" placeholder="Seu e-mail">
+          <button type="submit" class="btn--primario">Enviar</button>
+        </form>
+      </div>
+    
+      <div class="rodape__logo">
+         <p>© Clínica Saúde + | Todos os direitos reservados.</p>
+         <img src="../assets/images/logo.png" alt="Logo Clínica Saúde +" class="rodape__logo" width="120" height="56">
+      </div>
+   
+  </footer>
+
 </body>
 </html>
