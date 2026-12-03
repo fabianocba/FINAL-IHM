@@ -1,0 +1,42 @@
+.cadastro__titulo {
+  color: var(--cor-texto);
+  font-size: 1.8rem;
+}
+
+.forca-senha {
+  height: 6px;
+  margin-top: 10px;
+  background-color: #e3e3e3;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.forca-senha__barra {
+  height: 100%;
+  width: 0;
+  border-radius: 4px;
+  transition: width 0.3s, background-color 0.3s;
+}
+
+.forca-senha__barra--fraca {
+  width: 33%;
+  background-color: var(--cor-erro);
+}
+
+.forca-senha__barra--media {
+  width: 66%;
+  background-color: #f2a516;
+}
+
+.forca-senha__barra--forte {
+  width: 100%;
+  background-color: var(--cor-sucesso);
+}
+
+.forca-senha__texto {
+  display: block;
+  font-size: 0.8rem;
+  color: var(--cor-texto-suave);
+  margin-top: 4px;
+  min-height: 18px;
+}

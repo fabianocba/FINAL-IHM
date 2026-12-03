@@ -1,0 +1,87 @@
+.agendamento {
+  background-color: var(--cor-fundo-claro);
+}
+
+.agendamento__form {
+  max-width: 900px;
+  padding-top: 40px;
+  padding-bottom: 64px;
+}
+
+.agendamento__etapa {
+  display: block;
+  font-weight: 500;
+  margin: 0 0 10px 8px;
+  color: var(--cor-texto);
+}
+
+.agendamento__form .campo__caixa {
+  height: 60px;
+}
+
+.agendamento__dados {
+  border: none;
+}
+
+.agendamento__botao {
+  display: flex;
+  width: 85%;
+  height: 60px;
+  margin: 24px auto 0;
+  font-size: 1.15rem;
+}
+
+.horarios {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  background-color: var(--cor-branco);
+  border: 1px solid var(--cor-borda);
+  border-radius: var(--raio-campo);
+  padding: 16px 18px;
+  min-height: 60px;
+}
+
+.horarios__vazio {
+  color: var(--cor-rotulo);
+  align-self: center;
+}
+
+.horarios__botao {
+  background-color: var(--cor-fundo-claro);
+  border: 1px solid var(--cor-azul);
+  color: var(--cor-azul-escuro);
+  border-radius: 8px;
+  padding: 8px 16px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+.horarios__botao:hover {
+  background-color: #d6ecff;
+}
+
+.horarios__botao--selecionado,
+.horarios__botao--selecionado:hover {
+  background-color: var(--cor-azul);
+  color: var(--cor-branco);
+}
+
+.horarios__botao:disabled {
+  border-color: #cfcfcf;
+  color: #b3b3b3;
+  background-color: #f3f3f3;
+  text-decoration: line-through;
+  cursor: not-allowed;
+}
+
+.campo--erro .horarios {
+  border-color: var(--cor-erro);
+}
+
+@media (max-width: 560px) {
+  .agendamento__botao {
+    width: 100%;
+  }
+}

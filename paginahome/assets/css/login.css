@@ -1,0 +1,150 @@
+.pagina-acesso {
+  background-color: var(--cor-branco);
+}
+
+.acesso-topo {
+  background: var(--gradiente-principal);
+  color: var(--cor-branco);
+  text-align: center;
+  padding: 56px 24px 48px;
+}
+
+.acesso-topo__marca {
+  display: inline-flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.acesso-topo__logo {
+  width: 96px;
+  height: 96px;
+}
+
+.acesso-topo__nome {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  font-size: 2.4rem;
+  line-height: 1.05;
+  font-weight: 400;
+}
+
+.acesso-topo__nome strong {
+  font-weight: 700;
+}
+
+.acesso-topo__slogan {
+  margin-top: 12px;
+  font-weight: 500;
+}
+
+.acesso {
+  width: 100%;
+  max-width: 560px;
+  margin: 0 auto;
+  padding: 40px 24px 56px;
+}
+
+.acesso__titulo {
+  text-align: center;
+  font-size: 2rem;
+  font-weight: 500;
+  letter-spacing: 2px;
+  color: var(--cor-azul-escuro);
+}
+
+.acesso__destaque {
+  background: linear-gradient(90deg, #1f6b80, #36c9a5);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.acesso__subtitulo {
+  text-align: center;
+  color: var(--cor-texto-suave);
+  margin: 12px 0 32px;
+}
+
+.acesso__linha-rotulo {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+}
+
+.acesso__link-forte {
+  color: var(--cor-azul);
+  font-weight: 800;
+  font-size: 0.95rem;
+}
+
+.acesso__link-forte:hover,
+.acesso__link:hover {
+  text-decoration: underline;
+}
+
+.acesso__ver-senha {
+  background: none;
+  border: none;
+  cursor: pointer;
+  display: flex;
+}
+
+.acesso__ver-senha img {
+  width: 22px;
+}
+
+.acesso__botao {
+  margin-top: 28px;
+  height: 56px;
+  font-size: 1.1rem;
+}
+
+.acesso__divisor {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 28px 0 20px;
+  color: var(--cor-texto-suave);
+}
+
+.acesso__divisor::before,
+.acesso__divisor::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background-color: var(--cor-borda);
+}
+
+.acesso__whatsapp {
+  height: 54px;
+  font-weight: 500;
+}
+
+.acesso__rodape {
+  text-align: center;
+  color: var(--cor-texto-suave);
+  margin-top: 28px;
+}
+
+.acesso__link {
+  color: var(--cor-azul);
+  font-weight: 500;
+  margin-left: 6px;
+}
+
+.btn--carregando {
+  pointer-events: none;
+  opacity: 0.75;
+}
+
+@media (max-width: 560px) {
+  .acesso-topo__logo {
+    width: 64px;
+    height: 64px;
+  }
+
+  .acesso-topo__nome {
+    font-size: 1.7rem;
+  }
+}

@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Clínica Saúde + | Sua saúde em primeiro lugar</title>
+  <link rel="icon" href="assets/images/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="estilo.css">
+  <link rel="stylesheet" href="home.css">
+</head>
+<body>
+
+  <header class="cabecalho">
+    <div class="container cabecalho__conteudo">
+      <a href="index.html" class="cabecalho__logo">
+        <img src="assets/images/logo.png" alt="Clínica Saúde +">
+      </a>
+
+      <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="menu">
+        <ul class="menu__lista">
+          <li><a href="index.html" class="menu__link menu__link--ativo">Home</a></li>
+          <li><a href="#servicos" class="menu__link">Serviços</a></li>
+          <li><a href="#contato" class="menu__link">Contato</a></li>
+        </ul>
+        <a href="agendamento.html" class="menu__botao" id="btnConta" data-pasta="">Agendar consulta</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero__conteudo">
+        <div class="hero__texto">
+          <span class="hero__badge">Campanha de vacinação ativa</span>
+          <h1 class="hero__titulo">Sua saúde em primeiro lugar</h1>
+          <p class="hero__descricao">
+            Agende teleconsultas rápidas ou presenciais com os melhores
+            especialistas da região com apenas alguns cliques.
+          </p>
+          <a href="agendamento.html" class="btn btn--primario hero__botao">Agendar consulta agora</a>
+
+          <ul class="destaques">
+            <li class="destaques__item">
+              <strong class="destaques__titulo">Atendimento seguro</strong>
+              <span>Seus dados protegidos</span>
+            </li>
+            <li class="destaques__item">
+              <strong class="destaques__titulo">Agilidade</strong>
+              <span>Consultas rápidas</span>
+            </li>
+            <li class="destaques__item">
+              <strong class="destaques__titulo">Cuidado completo</strong>
+              <span>Pra você e sua família</span>
+            </li>
+          </ul>
+        </div>
+
+        <figure class="hero__imagem">
+          <img src="medica.png" alt="Médica sorrindo com estetoscópio"
+        </figure>
+      </div>
+    </section>
+
+    <section class="servicos" id="servicos">
+      <div class="container">
+        <img src="assets/images/icons/estrela.svg" alt="" class="servicos__estrela">
+        <h2 class="servicos__titulo">Serviços em destaque</h2>
+        <p class="servicos__subtitulo">Tudo o que você precisa pra cuidar da sua saúde</p>
+
+        <div class="servicos__grade">
+          <article class="cartao-servico">
+            <div class="cartao-servico__icone">
+              <img src="assets/images/icons/video.svg" alt="">
+            </div>
+            <h3 class="cartao-servico__titulo">Telemedicina</h3>
+            <p class="cartao-servico__texto">Consultas online 24h por dia com especialistas.</p>
+          </article>
+
+          <article class="cartao-servico">
+            <div class="cartao-servico__icone">
+              <img src="assets/images/icons/local.svg" alt="">
+            </div>
+            <h3 class="cartao-servico__titulo">Presencial</h3>
+            <p class="cartao-servico__texto">Agende sua consulta na nossa clínica com facilidade.</p>
+          </article>
+
+          <article class="cartao-servico">
+            <div class="cartao-servico__icone">
+              <img src="assets/images/icons/escudo.svg" alt="">
+            </div>
+            <h3 class="cartao-servico__titulo">Campanhas</h3>
+            <p class="cartao-servico__texto">Vacinação e prevenção pra você e sua família.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape" id="contato">
+    <div class="container rodape__conteudo">
+      <div>
+        <p class="rodape__marca">Clínica saúde +</p>
+        <p class="rodape__texto">Cuidando de você em todas as fases da vida.</p>
+        <a href="agendamento.html" class="btn btn--primario">Agendar consulta</a>
+      </div>
+
+      <div>
+        <h4 class="rodape__titulo">Contato</h4>
+        <ul class="rodape__lista">
+          <li>Rua Esperança, Nº 127 – Bela Vista</li>
+          <li>Guanambi – BA</li>
+          <li>(77) 99999-9999</li>
+          <li>contato@clinicasaudemais.com.br</li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="rodape__titulo">Receba novidades</h4>
+        <form class="rodape__form" id="formNewsletter" novalidate>
+          <input type="email" class="rodape__input" id="emailNewsletter" placeholder="Seu e-mail">
+          <button type="submit" class="btn btn--primario">Enviar</button>
+        </form>
+        <p class="rodape__mensagem" id="msgNewsletter"></p>
+      </div>
+    </div>
+    <p class="rodape__copy">© <span id="anoAtual"></span> Clínica Saúde +. Todos os direitos reservados.</p>
+  </footer>
+
+  <script src="script.js"></script>
+  <script src="home.js"></script>
+</body>
+</html>

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Entrar | Clínica Saúde +</title>
+  <link rel="icon" href="../assets/images/logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/estilo.css">
+  <link rel="stylesheet" href="../assets/css/login.css">
+</head>
+<body class="pagina-acesso">
+
+  <header class="acesso-topo">
+    <a href="../index.html" class="acesso-topo__marca">
+      <img src="../assets/images/logo.svg" alt="Logo Clínica Saúde +" class="acesso-topo__logo">
+      <span class="acesso-topo__nome">Clínica<strong>Saúde+</strong></span>
+    </a>
+    <p class="acesso-topo__slogan">Sua saúde onde estiver.</p>
+  </header>
+
+  <main class="acesso">
+    <h1 class="acesso__titulo">Bem <span class="acesso__destaque">vindo!</span></h1>
+    <p class="acesso__subtitulo">Faça login para continuar</p>
+
+    <form class="acesso__form" id="formLogin" novalidate>
+      <div class="campo">
+        <label for="loginEmail" class="campo__rotulo">E-mail</label>
+        <div class="campo__caixa">
+          <img src="../assets/images/icons/email.svg" alt="" class="campo__icone">
+          <input type="email" id="loginEmail" class="campo__input" placeholder="Ex.: gustavo@email.com" autocomplete="email">
+        </div>
+        <span class="campo__erro"></span>
+      </div>
+
+      <div class="campo">
+        <div class="acesso__linha-rotulo">
+          <label for="loginSenha" class="campo__rotulo">Senha</label>
+          <a href="#" class="acesso__link-forte" id="linkEsqueci">Esqueceu a senha?</a>
+        </div>
+        <div class="campo__caixa">
+          <img src="../assets/images/icons/chave.svg" alt="" class="campo__icone">
+          <input type="password" id="loginSenha" class="campo__input" placeholder="*********" autocomplete="current-password">
+          <button type="button" class="acesso__ver-senha" id="btnVerSenha" aria-label="Mostrar senha">
+            <img src="../assets/images/icons/olho.svg" alt="">
+          </button>
+        </div>
+        <span class="campo__erro"></span>
+      </div>
+
+      <button type="submit" class="btn btn--gradiente btn--largo acesso__botao" id="btnEntrar">Entrar</button>
+    </form>
+
+    <div class="acesso__divisor"><span>Ou continue com</span></div>
+
+    <button type="button" class="btn btn--contorno btn--largo acesso__whatsapp" id="btnWhatsapp">
+      <img src="../assets/images/icons/telefone.svg" alt="" class="campo__icone">
+      Entrar com WhatsApp
+    </button>
+
+    <p class="acesso__rodape">
+      Não tem uma conta? <a href="cadastro.html" class="acesso__link">Cadastre-se</a>
+    </p>
+  </main>
+
+  <script src="../assets/scripts/script.js"></script>
+  <script src="../assets/scripts/login.js"></script>
+</body>
+</html>

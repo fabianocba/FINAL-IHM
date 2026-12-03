@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Agendamento | Clínica Saúde +</title>
+  <link rel="icon" href="assets/images/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="estilo.css">
+  <link rel="stylesheet" href="agendamento.css">
+</head>
+<body>
+
+  <header class="cabecalho">
+    <div class="container cabecalho__conteudo">
+      <a href="index.html" class="cabecalho__logo">
+        <img src="assets/images/logo.png" alt="Clínica Saúde +">
+      </a>
+
+      <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="menu">
+        <ul class="menu__lista">
+          <li><a href="index.html" class="menu__link">Home</a></li>
+          <li><a href="index.html#servicos" class="menu__link">Serviços</a></li>
+          <li><a href="#contato" class="menu__link">Contato</a></li>
+        </ul>
+        <a href="login.html" class="menu__botao" id="btnConta" data-pasta="">Conta Paciente</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="agendamento">
+    <section class="banner">
+      <div class="banner__icone">
+        <img src="assets/images/icons/calendario.svg" alt="">
+      </div>
+      <h1 class="banner__titulo">Agendamento</h1>
+      <p class="banner__subtitulo">Preencha os dados abaixo para agendar sua consulta</p>
+    </section>
+
+    <form class="container agendamento__form" id="formAgendamento" novalidate>
+
+      <div class="campo">
+        <label for="agEspecialidade" class="agendamento__etapa">1. Especialidade</label>
+        <div class="campo__caixa">
+          <img src="assets/images/icons/mais.svg" alt="" class="campo__icone">
+          <select id="agEspecialidade" class="campo__input">
+            <option value="">Selecione a especialidade</option>
+          </select>
+        </div>
+        <span class="campo__erro"></span>
+      </div>
+
+      <div class="campo">
+        <label for="agProfissional" class="agendamento__etapa">2. Profissional</label>
+        <div class="campo__caixa">
+          <img src="assets/images/icons/usuario.svg" alt="" class="campo__icone">
+          <select id="agProfissional" class="campo__input" disabled>
+            <option value="">Selecione o profissional</option>
+          </select>
+        </div>
+        <span class="campo__erro"></span>
+      </div>
+
+      <div class="campo">
+        <label for="agData" class="agendamento__etapa">3. Data da consulta</label>
+        <div class="campo__caixa">
+          <img src="assets/images/icons/calendario.svg" alt="" class="campo__icone">
+          <select id="agData" class="campo__input" disabled>
+            <option value="">Selecione a data da consulta</option>
+          </select>
+        </div>
+        <span class="campo__erro"></span>
+      </div>
+
+      <div class="campo">
+        <span class="agendamento__etapa">4. Horário disponível</span>
+        <div class="horarios" id="listaHorarios">
+          <p class="horarios__vazio">Selecione o profissional e a data para ver os horários.</p>
+        </div>
+        <input type="hidden" id="agHorario">
+        <span class="campo__erro"></span>
+      </div>
+
+      <fieldset class="agendamento__dados">
+        <legend class="agendamento__etapa">5. Seus dados</legend>
+
+        <div class="campo">
+          <div class="campo__caixa">
+            <img src="assets/images/icons/usuario.svg" alt="" class="campo__icone">
+            <input type="text" id="agNome" class="campo__input" placeholder="Nome completo" aria-label="Nome completo">
+          </div>
+          <span class="campo__erro"></span>
+        </div>
+
+        <div class="campo">
+          <div class="campo__caixa">
+            <img src="assets/images/icons/email.svg" alt="" class="campo__icone">
+            <input type="email" id="agEmail" class="campo__input" placeholder="E-mail" aria-label="E-mail">
+          </div>
+          <span class="campo__erro"></span>
+        </div>
+
+        <div class="campo">
+          <div class="campo__caixa">
+            <img src="assets/images/icons/telefone.svg" alt="" class="campo__icone">
+            <input type="tel" id="agTelefone" class="campo__input" placeholder="Telefone/ Whatsapp" aria-label="Telefone ou WhatsApp">
+          </div>
+          <span class="campo__erro"></span>
+        </div>
+      </fieldset>
+
+      <button type="submit" class="btn btn--primario agendamento__botao">Confirmar agendamento</button>
+    </form>
+  </main>
+
+  <footer class="rodape" id="contato">
+    <div class="container rodape__conteudo">
+      <div>
+        <p class="rodape__marca">Clínica saúde +</p>
+        <p class="rodape__texto">Cuidando de você em todas as fases da vida.</p>
+        <a href="agendamento.html" class="btn btn--primario">Agendar consulta</a>
+      </div>
+
+      <div>
+        <h4 class="rodape__titulo">Contato</h4>
+        <ul class="rodape__lista">
+          <li>Rua Esperança, Nº 127 – Bela Vista</li>
+          <li>Guanambi – BA</li>
+          <li>(77) 99999-9999</li>
+          <li>contato@clinicasaudemais.com.br</li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="rodape__titulo">Receba novidades</h4>
+        <form class="rodape__form" id="formNewsletter" novalidate>
+          <input type="email" class="rodape__input" id="emailNewsletter" placeholder="Seu e-mail">
+          <button type="submit" class="btn btn--primario">Enviar</button>
+        </form>
+        <p class="rodape__mensagem" id="msgNewsletter"></p>
+      </div>
+    </div>
+    <p class="rodape__copy">© <span id="anoAtual"></span> Clínica Saúde +. Todos os direitos reservados.</p>
+  </footer>
+
+  <script src="script.js"></script>
+  <script src="agendamento.js"></script>
+</body>
+</html>

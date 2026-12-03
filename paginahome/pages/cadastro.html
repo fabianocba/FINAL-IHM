@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Criar conta | Clínica Saúde +</title>
+  <link rel="icon" href="../assets/images/logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/estilo.css">
+  <link rel="stylesheet" href="../assets/css/login.css">
+  <link rel="stylesheet" href="../assets/css/cadastro.css">
+</head>
+<body class="pagina-acesso">
+
+  <header class="acesso-topo">
+    <a href="../index.html" class="acesso-topo__marca">
+      <img src="../assets/images/logo.svg" alt="Logo Clínica Saúde +" class="acesso-topo__logo">
+      <span class="acesso-topo__nome">Clínica<strong>Saúde+</strong></span>
+    </a>
+    <p class="acesso-topo__slogan">Sua saúde onde estiver.</p>
+  </header>
+
+  <main class="acesso">
+    <h1 class="acesso__titulo cadastro__titulo">Criar Conta</h1>
+    <p class="acesso__subtitulo">Preencha suas informações para se cadastrar</p>
+
+    <form class="acesso__form" id="formCadastro" novalidate>
+      <div class="campo">
+        <label for="cadNome" class="campo__rotulo">Nome</label>
+        <div class="campo__caixa">
+          <img src="../assets/images/icons/usuario.svg" alt="" class="campo__icone">
+          <input type="text" id="cadNome" class="campo__input" placeholder="Digite seu nome" autocomplete="name">
+        </div>
+        <span class="campo__erro"></span>
+      </div>
+
+      <div class="campo">
+        <label for="cadEmail" class="campo__rotulo">E-mail</label>
+        <div class="campo__caixa">
+          <img src="../assets/images/icons/email.svg" alt="" class="campo__icone">
+          <input type="email" id="cadEmail" class="campo__input" placeholder="Digite seu e-mail" autocomplete="email">
+        </div>
+        <span class="campo__erro"></span>
+      </div>
+
+      <div class="campo">
+        <label for="cadSenha" class="campo__rotulo">Senha</label>
+        <div class="campo__caixa">
+          <img src="../assets/images/icons/chave.svg" alt="" class="campo__icone">
+          <input type="password" id="cadSenha" class="campo__input" placeholder="Digite sua senha" autocomplete="new-password">
+        </div>
+        <div class="forca-senha">
+          <div class="forca-senha__barra" id="barraForca"></div>
+        </div>
+        <span class="forca-senha__texto" id="textoForca"></span>
+        <span class="campo__erro"></span>
+      </div>
+
+      <div class="campo">
+        <div class="campo__caixa">
+          <img src="../assets/images/icons/chave.svg" alt="" class="campo__icone">
+          <input type="password" id="cadConfirmar" class="campo__input" placeholder="Digite sua senha novamente" autocomplete="new-password">
+        </div>
+        <span class="campo__erro"></span>
+      </div>
+
+      <div class="campo">
+        <label for="cadTelefone" class="campo__rotulo">Telefone</label>
+        <div class="campo__caixa">
+          <img src="../assets/images/icons/telefone.svg" alt="" class="campo__icone">
+          <input type="tel" id="cadTelefone" class="campo__input" placeholder="Telefone/ Whatsapp" autocomplete="tel">
+        </div>
+        <span class="campo__erro"></span>
+      </div>
+
+      <button type="submit" class="btn btn--gradiente btn--largo acesso__botao" id="btnCriar">Criar conta</button>
+    </form>
+
+    <p class="acesso__rodape">
+      Já tem uma conta? <a href="login.html" class="acesso__link">Entrar</a>
+    </p>
+  </main>
+
+  <script src="../assets/scripts/script.js"></script>
+  <script src="../assets/scripts/cadastro.js"></script>
+</body>
+</html>

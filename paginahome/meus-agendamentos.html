@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meus Agendamentos | Clínica Saúde +</title>
+  <link rel="icon" href="assets/images/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="estilo.css">
+  <link rel="stylesheet" href="meus-agendamentos.css">
+</head>
+<body>
+
+  <header class="cabecalho">
+    <div class="container cabecalho__conteudo">
+      <a href="index.html" class="cabecalho__logo">
+        <img src="assets/images/logo.png" alt="Clínica Saúde +">
+      </a>
+
+      <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="menu">
+        <ul class="menu__lista">
+          <li><a href="index.html" class="menu__link">Home</a></li>
+          <li><a href="index.html#servicos" class="menu__link">Serviços</a></li>
+          <li><a href="#contato" class="menu__link">Contato</a></li>
+        </ul>
+        <a href="login.html" class="menu__botao" id="btnConta" data-pasta="">Conta Paciente</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="consultas">
+    <section class="banner">
+      <div class="banner__icone">
+        <img src="assets/images/icons/calendario.svg" alt="">
+      </div>
+      <h1 class="banner__titulo" id="tituloPagina">Meus Agendamentos</h1>
+    </section>
+
+    <section class="container confirmacao" id="secaoConfirmacao" hidden>
+      <img src="assets/images/icons/check.svg" alt="" class="confirmacao__check">
+      <h2 class="confirmacao__mensagem">Sua consulta foi agendada com sucesso!</h2>
+      <h3 class="consultas__subtitulo">Detalhes da consulta</h3>
+      <div id="cartaoConfirmacao"></div>
+      <a href="meus-agendamentos.html" class="btn btn--primario consultas__botao">Meus Agendamentos</a>
+    </section>
+
+    <section class="container" id="secaoLista" hidden>
+      <div class="consultas__lista" id="listaConsultas"></div>
+
+      <div class="consultas__vazio" id="mensagemVazia" hidden>
+        <p>Você ainda não possui consultas agendadas.</p>
+        <a href="agendamento.html" class="btn btn--primario">Agendar consulta</a>
+      </div>
+
+      <a href="index.html" class="btn btn--primario consultas__botao">Voltar para a página inicial</a>
+    </section>
+  </main>
+
+  <footer class="rodape" id="contato">
+    <div class="container rodape__conteudo">
+      <div>
+        <p class="rodape__marca">Clínica saúde +</p>
+        <p class="rodape__texto">Cuidando de você em todas as fases da vida.</p>
+        <a href="agendamento.html" class="btn btn--primario">Agendar consulta</a>
+      </div>
+
+      <div>
+        <h4 class="rodape__titulo">Contato</h4>
+        <ul class="rodape__lista">
+          <li>Rua Esperança, Nº 127 – Bela Vista</li>
+          <li>Guanambi – BA</li>
+          <li>(77) 99999-9999</li>
+          <li>contato@clinicasaudemais.com.br</li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="rodape__titulo">Receba novidades</h4>
+        <form class="rodape__form" id="formNewsletter" novalidate>
+          <input type="email" class="rodape__input" id="emailNewsletter" placeholder="Seu e-mail">
+          <button type="submit" class="btn btn--primario">Enviar</button>
+        </form>
+        <p class="rodape__mensagem" id="msgNewsletter"></p>
+      </div>
+    </div>
+    <p class="rodape__copy">© <span id="anoAtual"></span> Clínica Saúde +. Todos os direitos reservados.</p>
+  </footer>
+
+  <script src="script.js"></script>
+  <script src="meus-agendamentos.js"></script>
+</body>
+</html>

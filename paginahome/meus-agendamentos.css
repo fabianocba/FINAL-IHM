@@ -1,0 +1,127 @@
+.consultas {
+  background-color: var(--cor-fundo-claro);
+  padding-bottom: 64px;
+}
+
+.consultas .container {
+  max-width: 900px;
+  padding-top: 40px;
+  text-align: center;
+}
+
+.consultas__subtitulo {
+  font-size: 1.1rem;
+  font-weight: 500;
+  color: var(--cor-azul-escuro);
+  margin: 32px 0 16px;
+}
+
+.consultas__botao {
+  display: flex;
+  width: 85%;
+  max-width: 760px;
+  height: 60px;
+  margin: 48px auto 0;
+  font-size: 1.25rem;
+  font-weight: 500;
+}
+
+.consultas__lista {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+  margin-top: 24px;
+}
+
+.consultas__vazio {
+  margin-top: 32px;
+  color: var(--cor-texto-suave);
+}
+
+.consultas__vazio p {
+  margin-bottom: 16px;
+}
+
+.confirmacao__check {
+  width: 130px;
+  margin: 0 auto 24px;
+  animation: aparecer 0.6s ease-out;
+}
+
+.confirmacao__mensagem {
+  font-size: 1.4rem;
+  font-weight: 500;
+  color: var(--cor-azul-escuro);
+}
+
+@keyframes aparecer {
+  from {
+    transform: scale(0.4);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.cartao-consulta {
+  background-color: var(--cor-branco);
+  border: 1px solid var(--cor-borda);
+  border-radius: var(--raio-cartao);
+  box-shadow: var(--sombra-cartao);
+  padding: 24px 28px;
+  max-width: 620px;
+  margin: 0 auto;
+  text-align: left;
+}
+
+.cartao-consulta__item {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 10px 0;
+  font-size: 1.05rem;
+}
+
+.cartao-consulta__item img {
+  width: 42px;
+  height: 42px;
+  flex-shrink: 0;
+}
+
+.cartao-consulta__acoes {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 8px;
+}
+
+.cartao-consulta__cancelar {
+  background: none;
+  border: 1px solid var(--cor-erro);
+  color: var(--cor-erro);
+  border-radius: 8px;
+  padding: 6px 14px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+.cartao-consulta__cancelar:hover,
+.cartao-consulta__cancelar--confirmar {
+  background-color: var(--cor-erro);
+  color: var(--cor-branco);
+}
+
+.cartao-consulta--saindo {
+  opacity: 0;
+  transform: translateX(40px);
+  transition: opacity 0.4s, transform 0.4s;
+}
+
+@media (max-width: 560px) {
+  .consultas__botao {
+    width: 100%;
+    font-size: 1.05rem;
+  }
+}
